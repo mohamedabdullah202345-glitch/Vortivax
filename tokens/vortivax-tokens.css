@@ -1,30 +1,39 @@
-/* Vortivax Design Tokens — v0.1
-   Calm dark-first software identity. Keep brand colors consistent across products. */
+/* Vortivax Design Tokens — v0.2
+   Source of truth: tokens/tokens.json
+*/
+
 :root {
   color-scheme: dark;
-  --vv-brand-blue: #2563EB;
-  --vv-brand-cyan: #06B6D4;
-  --vv-brand-white: #FFFFFF;
-  --vv-brand-black: #090B10;
 
-  --vv-bg: #0D1118;
-  --vv-surface: #141A24;
-  --vv-surface-elevated: #1A2230;
-  --vv-surface-subtle: #10151E;
+  /* Brand Colors */
+  --vv-brand-blue: #2563eb;
+  --vv-brand-cyan: #06b6d4;
+  --vv-brand-white: #ffffff;
+  --vv-brand-black: #090b10;
+
+  /* Dark Theme */
+  --vv-bg: #0d1118;
+  --vv-surface: #141a24;
+  --vv-surface-elevated: #1a2230;
+  --vv-surface-subtle: #10151e;
   --vv-border: #293344;
 
-  --vv-text-primary: #F3F6FC;
-  --vv-text-secondary: #A5B0C0;
+  --vv-text-primary: #f3f6fc;
+  --vv-text-secondary: #a5b0c0;
   --vv-text-muted: #788598;
 
   --vv-primary: var(--vv-brand-blue);
-  --vv-primary-hover: #1D4ED8;
+  --vv-primary-hover: #1d4ed8;
   --vv-accent: var(--vv-brand-cyan);
-  --vv-success: #22A06B;
-  --vv-warning: #D99A38;
-  --vv-danger: #D85C64;
+  --vv-success: #22a06b;
+  --vv-warning: #d99a38;
+  --vv-danger: #d85c64;
 
-  --vv-font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  /* Typography */
+  --vv-font-sans:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
   --vv-text-xs: 0.75rem;
   --vv-text-sm: 0.875rem;
   --vv-text-md: 1rem;
@@ -34,6 +43,17 @@
   --vv-text-3xl: 1.875rem;
   --vv-text-4xl: 2.25rem;
 
+  --vv-weight-regular: 400;
+  --vv-weight-medium: 500;
+  --vv-weight-semibold: 600;
+  --vv-weight-bold: 700;
+
+  --vv-leading-tight: 1.2;
+  --vv-leading-normal: 1.5;
+  --vv-leading-relaxed: 1.65;
+
+  /* Spacing */
+  --vv-space-0: 0;
   --vv-space-1: 0.25rem;
   --vv-space-2: 0.5rem;
   --vv-space-3: 0.75rem;
@@ -45,6 +65,7 @@
   --vv-space-12: 3rem;
   --vv-space-16: 4rem;
 
+  /* Radius */
   --vv-radius-sm: 8px;
   --vv-radius-md: 12px;
   --vv-radius-lg: 16px;
@@ -52,42 +73,54 @@
   --vv-radius-2xl: 24px;
   --vv-radius-pill: 9999px;
 
+  /* Borders */
   --vv-border-width: 1px;
+  --vv-border-width-hairline: 1px;
+  --vv-border-width-strong: 2px;
+
+  /* Shadows */
   --vv-shadow-card: 0 8px 24px rgba(0, 0, 0, 0.18);
   --vv-shadow-popover: 0 16px 40px rgba(0, 0, 0, 0.24);
-  --vv-focus-ring: 0 0 0 3px rgba(37, 99, 235, 0.22);
+  --vv-shadow-focus: 0 0 0 3px rgba(37, 99, 235, 0.22);
 
+  /* Motion */
   --vv-motion-fast: 120ms;
   --vv-motion-normal: 180ms;
   --vv-motion-slow: 260ms;
   --vv-ease: cubic-bezier(0.2, 0, 0, 1);
 }
 
+/* Light Theme */
 [data-theme="light"] {
   color-scheme: light;
-  --vv-bg: #F4F6FA;
-  --vv-surface: #FFFFFF;
-  --vv-surface-elevated: #FFFFFF;
-  --vv-surface-subtle: #EAEFF6;
-  --vv-border: #D9E0EA;
+
+  --vv-bg: #f4f6fa;
+  --vv-surface: #ffffff;
+  --vv-surface-elevated: #ffffff;
+  --vv-surface-subtle: #eaeff6;
+  --vv-border: #d9e0ea;
+
   --vv-text-primary: #172033;
   --vv-text-secondary: #526176;
-  --vv-text-muted: #77859A;
-  --vv-primary: #2563EB;
-  --vv-primary-hover: #1D4ED8;
-  --vv-accent: #0891B2;
-  --vv-success: #16865A;
-  --vv-warning: #A86B13;
-  --vv-danger: #C2414B;
+  --vv-text-muted: #64748b;
+
+  --vv-primary: #2563eb;
+  --vv-primary-hover: #1d4ed8;
+  --vv-accent: #0891b2;
+  --vv-success: #16865a;
+  --vv-warning: #a86b13;
+  --vv-danger: #c2414b;
 }
 
-/* Optional starter primitives — deliberately restrained, no neon glow by default. */
+/* Starter Components */
 .vv-card {
   background: var(--vv-surface);
-  border: var(--vv-border-width) solid var(--vv-border);
+  border: var(--vv-border-width-hairline) solid var(--vv-border);
   border-radius: var(--vv-radius-lg);
   box-shadow: var(--vv-shadow-card);
+  color: var(--vv-text-primary);
 }
+
 .vv-button {
   display: inline-flex;
   align-items: center;
@@ -95,15 +128,38 @@
   gap: var(--vv-space-2);
   min-height: 40px;
   padding: 0 var(--vv-space-4);
-  border: 1px solid transparent;
+  border: var(--vv-border-width-hairline) solid transparent;
   border-radius: var(--vv-radius-md);
   background: var(--vv-primary);
-  color: #fff;
-  font: 500 var(--vv-text-sm)/1 var(--vv-font-sans);
+  color: var(--vv-brand-white);
+  font-family: var(--vv-font-sans);
+  font-size: var(--vv-text-sm);
+  font-weight: var(--vv-weight-medium);
+  line-height: var(--vv-leading-tight);
   cursor: pointer;
-  transition: background var(--vv-motion-normal) var(--vv-ease), transform var(--vv-motion-fast) var(--vv-ease);
+  transition:
+    background var(--vv-motion-normal) var(--vv-ease),
+    transform var(--vv-motion-fast) var(--vv-ease);
 }
-.vv-button:hover { background: var(--vv-primary-hover); }
-.vv-button:active { transform: translateY(1px); }
-.vv-button:focus-visible { outline: none; box-shadow: var(--vv-focus-ring); }
-.vv-button:disabled { opacity: .48; cursor: not-allowed; }
+
+.vv-button:hover:not(:disabled) {
+  background: var(--vv-primary-hover);
+}
+
+.vv-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.vv-button:focus-visible {
+  outline: 2px solid var(--vv-primary);
+  outline-offset: 3px;
+  box-shadow: var(--vv-shadow-focus);
+}
+
+.vv-button:disabled {
+  opacity: 1;
+  background: var(--vv-surface-subtle);
+  border-color: var(--vv-border);
+  color: var(--vv-text-secondary);
+  cursor: not-allowed;
+}
