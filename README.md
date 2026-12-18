@@ -79,7 +79,7 @@ Vortivax/
 The initial visual direction is based on:
 
 - Calm, dark-first technology identity (`#090B10`).
-- Restrained blue (`#2563EB`) and cyan (`#06B6D4`) accents with pure white (`#FFFFFF`).
+- Restrained blue (`#2563EB`) and soft blue (`#3B82F6`) accents with pure white (`#FFFFFF`).
 - Inter typography.
 - 4px spacing scale.
 - Semantic design tokens.
@@ -98,7 +98,7 @@ Example:
 ```css
 :root {
   background: var(--vv-bg);
-  color: var(--vv-text-primary);
+  color: var(--vv-text);
 }
 ```
 

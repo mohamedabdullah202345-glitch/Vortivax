@@ -10,6 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="../design-system/tokens.css" />
 
     <style>
       :root {
@@ -102,35 +103,19 @@
       .logo-box {
         display: flex;
         align-items: center;
-        gap: 14px;
-        padding: 24px;
+        justify-content: center;
+        padding: 20px;
         background: var(--vv-bg);
         border: 1px solid var(--vv-border);
         border-radius: var(--r);
       }
 
       .logo-box img {
-        width: 44px;
-        height: 44px;
+        max-width: 100%;
+        height: auto;
+        max-height: 110px;
         object-fit: contain;
-      }
-
-      .logo-placeholder {
-        width: 44px;
-        height: 44px;
-        border-radius: 10px;
-        background: var(--vv-primary);
-        display: grid;
-        place-items: center;
-        font-weight: 700;
-        font-size: 20px;
-        color: var(--vv-text);
-      }
-
-      .wordmark {
-        font-size: 22px;
-        font-weight: 700;
-        letter-spacing: -0.02em;
+        border-radius: 8px;
       }
 
       .icons {
@@ -141,35 +126,26 @@
       }
 
       .app {
-        display: grid;
-        place-items: center;
         border-radius: 14px;
-        font-weight: 700;
         border: 1px solid var(--vv-border);
+        object-fit: cover;
+        background: var(--vv-bg);
       }
 
       .app.lg {
-        width: 64px;
-        height: 64px;
-        font-size: 24px;
-        background: var(--vv-primary);
-        color: #ffffff;
+        width: 72px;
+        height: 72px;
       }
 
       .app.md {
-        width: 48px;
-        height: 48px;
-        font-size: 18px;
-        background: var(--vv-bg);
-        color: var(--vv-accent);
+        width: 52px;
+        height: 52px;
       }
 
       .app.sm {
-        width: 32px;
-        height: 32px;
-        font-size: 13px;
-        background: var(--vv-surface);
-        color: #ffffff;
+        width: 34px;
+        height: 34px;
+        border-radius: 8px;
       }
 
       .palette {
@@ -260,19 +236,31 @@
         <section class="card">
           <div class="card-title">Dark Logo</div>
           <div class="logo-box">
-            <!-- لاستخدام صورتك الخاصة، امسح السطر اللي تحت وشيل التعليق عن وسم img -->
-            <div class="logo-placeholder">V</div>
-            <!-- <img src="logo.png" alt="Vortivax Logo" /> -->
-            <div class="wordmark">Vortivax</div>
+            <img
+              src="../assets/logo/master/vortivax-logo-dark.png"
+              alt="Vortivax Logo Dark"
+            />
           </div>
         </section>
 
         <section class="card">
           <div class="card-title">App Icons</div>
           <div class="icons">
-            <div class="app lg">V</div>
-            <div class="app md">V</div>
-            <div class="app sm">V</div>
+            <img
+              class="app lg"
+              src="../assets/logo/master/vortivax-app-icon.png"
+              alt="Vortivax App Icon Large"
+            />
+            <img
+              class="app md"
+              src="../assets/logo/master/vortivax-app-icon.png"
+              alt="Vortivax App Icon Medium"
+            />
+            <img
+              class="app sm"
+              src="../assets/logo/master/vortivax-app-icon.png"
+              alt="Vortivax App Icon Small"
+            />
           </div>
         </section>
 
