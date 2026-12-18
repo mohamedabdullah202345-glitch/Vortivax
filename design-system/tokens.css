@@ -1,11 +1,10 @@
 ﻿:root {
-  --vv-bg: #090B10;
-  --vv-surface: #0F141F;
-  --vv-primary: #2563EB;
-  --vv-accent: #06B6D4;
-  --vv-text: #FFFFFF;
-  --vv-text-muted: #94A3B8;
-  --vv-radius-sm: 8px;
-  --vv-radius-md: 12px;
-  --vv-radius-lg: 20px;
+  --vv-bg: #090b10;
+  --vv-surface: #0f141f;
+  --vv-border: #1e293b;
+  --vv-primary: #2563eb;
+  --vv-accent: #3b82f6;
+  --vv-text: #ffffff;
+  --vv-muted: #94a3b8;
+  --r: 12px;
 }
