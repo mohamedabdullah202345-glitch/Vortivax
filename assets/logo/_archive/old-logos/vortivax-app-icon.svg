@@ -1,0 +1,30 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Vortivax app icon</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D111A"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <linearGradient id="vOuter" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="vInner" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="wing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <!-- الجناح الأيمن والأيسر للـ V الأزرق -->
+  <path d="M126 196 L256 418 L392 178 C400 164 410 154 422 146 L358 146 C346 146 336 154 328 168 L256 296 L190 196 Z" fill="url(#vOuter)"/>
+  <!-- الطبقة الداخلية العميقة للـ V -->
+  <path d="M174 196 L256 346 L336 196 L312 196 L256 298 L198 196 Z" fill="url(#vInner)"/>
+  <!-- الجناح الأبيض الانسيابي -->
+  <path d="M110 112 C142 152 192 148 232 172 C258 188 266 218 248 248 C252 214 236 196 204 188 C156 176 118 158 110 112 Z" fill="url(#wing)"/>
+</svg>
