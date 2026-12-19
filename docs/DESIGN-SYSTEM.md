@@ -142,3 +142,7 @@ The Design System is a shared foundation, not a frozen specification. Changes sh
 ---
 
 Vortivax Design System — Foundation v0.2.0
+
+## Theme readiness
+
+The token stylesheet defines both dark and light semantic values. The current Vortivax marketing site and brand preview are dark-first and are not yet fully validated in light mode; do not describe the site as fully light-theme supported until all surfaces, overlays, borders, and contrast states have been reviewed. The marketing site's existing `.btn` classes are legacy page styles; the `.vv-*` classes are the reusable foundation primitives. Consolidate them only during a deliberate site UI implementation, not as an incidental cleanup.
