@@ -92,8 +92,8 @@ body {
   font-weight: 600;
   text-decoration: none;
   transition:
-    transform 0.2s,
-    box-shadow 0.2s;
+    transform var(--vv-motion-fast) var(--vv-ease-standard),
+    box-shadow var(--vv-motion-normal) var(--vv-ease-standard);
 }
 .btn-primary {
   background: linear-gradient(135deg, var(--vv-primary), var(--vv-accent));
@@ -187,8 +187,8 @@ section {
   padding: 24px;
   backdrop-filter: blur(12px);
   transition:
-    border-color 0.2s,
-    transform 0.2s;
+    border-color var(--vv-motion-normal) var(--vv-ease-standard),
+    transform var(--vv-motion-fast) var(--vv-ease-standard);
 }
 .card:hover {
   border-color: rgba(59, 130, 246, 0.45);
