@@ -37,23 +37,18 @@ Its foundation includes:
 ```text
 Vortivax/
 ├── assets/
-│   ├── images/
 │   └── logo/
-│       ├── master/
-│       │   ├── vortivax-app-icon.png
-│       │   └── vortivax-logo-dark.png
-│       ├── exports/
-│       └── _archive/
-│           ├── old-logos/
-│           └── old-tokens/
+│       └── master/
+│           ├── vortivax-app-icon.png
+│           └── vortivax-logo-dark.png
 ├── design-system/
 │   ├── components.css
 │   ├── tokens.css
 │   └── tokens.json
 ├── docs/
 │   ├── BRAND-GUIDELINES.md
-│   ├── DESIGN-SYSTEM.md
-│   └── LOGO-*.md
+│   ├── COMPONENTS.md
+│   └── DESIGN-SYSTEM.md
 ├── preview/
 │   └── vortivax-brand-preview.html
 ├── .gitignore
@@ -73,7 +68,7 @@ The current visual foundation uses:
 - Inter typography.
 - 4px spacing scale.
 - Semantic design tokens.
-- Reusable CSS primitives for buttons, form fields, textareas, and cards.
+- Reusable CSS primitives for buttons, form fields, textareas, selects, and cards.
 - Dark theme is the current validated experience; light-theme tokens are defined but the site is not yet fully validated in light mode.
 
 ## Quick Start
