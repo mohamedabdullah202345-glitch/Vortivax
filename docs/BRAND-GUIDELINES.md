@@ -1,20 +1,22 @@
-# Vortivax Brand Foundations — v0.2
+# Vortivax Brand Guidelines
+
+**Version:** 0.2.0  
+**Status:** Foundation  
+**Design source of truth:** `design-system/tokens.json` and `design-system/tokens.css`
 
 ## 1. Brand Direction
 
-Premium, calm, human-centered technology.
+Vortivax is a software and technology brand built around thoughtful, useful, and well-crafted digital products.
 
-Vortivax creates thoughtful software experiences that prioritize clarity, reliability, usability, and purposeful design.
+The identity should feel calm, confident, modern, and dependable. It should communicate technical capability without relying on visual noise.
 
-The visual identity should feel modern and refined without becoming visually noisy.
+### Design principles
 
-**Design principles:**
-
-- Dark-first, practical, and readable.
-- Minimal visual noise.
-- Clear hierarchy and intentional spacing.
-- Functional over decorative.
-- Consistent across products and platforms.
+- **Clarity:** Make information and interfaces easy to understand.
+- **Purpose:** Every visual element should serve a clear function.
+- **Quality:** Prioritize consistency, reliability, and careful execution.
+- **Simplicity:** Avoid unnecessary complexity and decoration.
+- **Consistency:** Use the same visual foundations across products and platforms.
 
 Avoid excessive neon, large glows, busy gradients, and decorative effects that compete with content.
 
@@ -23,65 +25,85 @@ Avoid excessive neon, large glows, busy gradients, and decorative effects that c
 Vortivax should communicate:
 
 - **Confident:** Clear and deliberate, never loud.
-- **Intelligent:** Thoughtful solutions and structured experiences.
-- **Reliable:** Consistent behavior and predictable interfaces.
-- **Human-centered:** Technology should feel approachable.
+- **Intelligent:** Structured thinking and thoughtful solutions.
+- **Reliable:** Consistent behavior and predictable experiences.
+- **Approachable:** Technology should feel understandable and usable.
 - **Refined:** Attention to detail without unnecessary decoration.
 
 ## 3. Core Brand Colors
 
-- Vortivax Blue: `#2563EB` — primary actions and selected states.
-- Vortivax Cyan: `#06B6D4` — secondary accent; use sparingly.
-- White: `#FFFFFF` — logo components and high-contrast text when needed.
-- OLED Black: `#090B10` — brand anchor, not the only UI background.
+Vortivax uses one primary brand color. Do not introduce a second competing accent.
 
-## 4. UI Neutrals
+| Role | Name | Value |
+|---|---|---|
+| Primary brand | Vortivax Blue | `#3B82F6` |
+| Primary hover | Deep Blue | `#2563EB` |
+| On-primary | White | `#FFFFFF` |
 
-- App background: `#0D1118`
-- Surface: `#141A24`
-- Elevated surface: `#1A2230`
-- Border: `#293344`
-- Primary text: `#F3F6FC`
-- Secondary text: `#A5B0C0`
+The former cyan accent is retired and must not be used in new designs.
 
-Use semantic tokens instead of hardcoding colors throughout product interfaces.
+## 4. Interface Color Foundations
+
+### Dark theme (default)
+
+| Role | Value |
+|---|---|
+| Background | `#090B10` |
+| Surface | `#0F141F` |
+| Elevated surface | `#151D2B` |
+| Border | `#1E293B` |
+| Primary text | `#FFFFFF` |
+| Muted text | `#94A3B8` |
+
+### Light theme
+
+| Role | Value |
+|---|---|
+| Background | `#F8FAFC` |
+| Surface | `#FFFFFF` |
+| Elevated surface | `#F1F5F9` |
+| Border | `#E2E8F0` |
+| Primary text | `#0F172A` |
+| Muted text | `#64748B` |
+
+Use semantic CSS variables from the design system instead of hardcoding interface colors.
 
 ## 5. Typography
 
-Primary typeface: Inter.
+- **Primary typeface:** Inter.
+- **Fallback:** system UI sans-serif stack.
 
-Fallback: system sans-serif stack.
+| Weight | Value | Usage |
+|---|---:|---|
+| Regular | 400 | Body text |
+| Medium | 500 | Controls and labels |
+| Semibold | 600 | Subheadings and emphasis |
+| Bold | 700 | Main headings, used selectively |
 
-- 400 — body text.
-- 500 — controls and labels.
-- 600 — headings.
-- 700 — strong emphasis, used sparingly.
+Maintain readable line lengths, comfortable line height, and a clear hierarchy.
 
-Maintain readable line lengths and clear type hierarchy.
+## 6. Spacing and Shape
 
-## 6. Shape and Spacing
+Use a 4px spacing base. Prefer the shared spacing tokens over arbitrary values.
 
-Use a 4px spacing base.
+| Token | Value |
+|---|---:|
+| Small radius | 8px |
+| Medium radius | 12px |
+| Large radius | 16px |
+| Extra-large radius | 20px |
 
-Common radii:
-
-- 8px — inputs.
-- 12px — controls.
-- 16px — cards.
-- 20px — large panels.
-
-Prefer consistent spacing over decorative separators.
+Use consistent spacing and restrained borders. Avoid decorative separators without a clear purpose.
 
 ## 7. Interaction and Motion
 
-- Blue is the primary action color.
-- Cyan is an accent, not a second primary action color.
+- Use Vortivax Blue for primary actions and selected states.
+- Use status colors only for meaningful feedback.
 - Provide visible keyboard focus.
-- Disabled controls must remain legible.
-- Motion should be short and purposeful, generally 120–260ms.
-- Important interactions must provide clear feedback.
-
-Never use animation as a substitute for useful feedback.
+- Disabled controls must remain understandable.
+- Keep transitions purposeful, generally between 120ms and 260ms.
+- Respect reduced-motion preferences.
+- Never use animation as a substitute for clear feedback.
 
 ## 8. Accessibility
 
@@ -91,39 +113,35 @@ Never use animation as a substitute for useful feedback.
 - Make focus indicators clearly visible.
 - Use readable text sizes.
 - Respect reduced-motion preferences.
-- Keep disabled states distinguishable without making their labels unreadable.
+- Provide accessible names and labels for controls.
 
-Accessibility should be considered throughout design and development, not added at the end.
+Accessibility is part of the design process, not a final polish step.
 
 ## 9. Themes
 
-Dark is the default theme.
+Dark is the default theme. Light theme uses the same semantic token names with adjusted neutral values.
 
-Light theme uses the same semantic token names and brand blue, with adjusted neutrals and a slightly darker cyan for readability.
-
-Components must use semantic tokens so both themes remain consistent.
+Components must consume semantic tokens so both themes remain consistent.
 
 ## 10. Asset Usage
 
 - Use approved logo assets consistently.
 - Preserve logo proportions.
 - Do not stretch, distort, or arbitrarily recolor the logo.
-- Avoid placing the logo on backgrounds that reduce its visibility.
+- Avoid backgrounds that reduce logo visibility.
 - Keep icon styles consistent within each product.
 - Do not introduce decorative assets without a clear purpose.
 
 ## 11. Logo Status
 
-The SVG files in this starter kit are editable geometric approximations of the supplied raster concept, not verified pixel-perfect vector artwork.
+The currently stored raster logo assets remain the active visual references. The archived SVG drafts are not approved production masters.
 
-Review and adjust anchor points before treating them as trademark-ready master artwork.
+**Status:** Raster reference active / production SVG deferred.
 
-**Status:** Concept / Pending Finalization.
+## 12. Governance
 
-## 12. Versioning
+Changes to core brand colors, typography, logo geometry, or design principles must be reflected in the design tokens and documented before adoption.
 
-This document describes the Vortivax visual foundation.
+The design tokens are the single source of truth for shared visual values.
 
-Changes to core brand colors, typography, logo geometry, or design principles should be documented and reviewed before adoption.
-
-**Current version:** 0.2
+**Current version:** 0.2.0
