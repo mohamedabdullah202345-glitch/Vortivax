@@ -2,6 +2,15 @@
 
 All notable changes to Vortivax are documented here.
 
+## [0.2.2] - 2026-12-19
+
+### Improved
+
+- Aligned marketing-site transition timing with shared motion tokens.
+- Added reduced-motion handling to the marketing site.
+- Removed unused legacy button styles from the component preview.
+- Documented the current dark-first/light-theme support boundary and legacy button distinction.
+
 ## [0.2.1] - 2026-12-19
 
 ### Added
