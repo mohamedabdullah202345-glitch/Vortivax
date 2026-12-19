@@ -2,6 +2,18 @@
 
 All notable changes to Vortivax are documented here.
 
+## [0.2.1] - 2026-12-19
+
+### Added
+
+- Added reusable CSS primitives for Button, Input, Textarea, and Card.
+- Added shared focus-visible, disabled, and reduced-motion behavior.
+- Expanded the local brand preview with core component examples.
+
+### Fixed
+
+- Updated the brand preview foundation label to version 0.2.0.
+
 ## [0.2.0] - 2026-12-19
 
 ### Changed
