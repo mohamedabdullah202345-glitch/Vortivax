@@ -36,7 +36,7 @@ Do not create competing global values in individual products. If a shared value 
 - Vortivax Blue (`#3B82F6`) is the single primary brand color.
 - Deep Blue (`#2563EB`) is reserved for hover and pressed emphasis.
 - The former cyan accent is retired.
-- Support both dark and light themes.
+- Use semantic tokens for dark and light theme values. The current marketing site and preview remain dark-first; light mode is not considered fully supported until all surfaces and states are validated.
 - Use status colors consistently for success, warning, danger, and information.
 - Maintain sufficient contrast between text and backgrounds.
 
