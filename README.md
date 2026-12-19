@@ -47,6 +47,7 @@ Vortivax/
 │           ├── old-logos/
 │           └── old-tokens/
 ├── design-system/
+│   ├── components.css
 │   ├── tokens.css
 │   └── tokens.json
 ├── docs/
@@ -72,6 +73,7 @@ The current visual foundation uses:
 - Inter typography.
 - 4px spacing scale.
 - Semantic design tokens.
+- Reusable CSS primitives for buttons, form fields, textareas, and cards.
 - Dark and light theme support.
 
 ## Quick Start
