@@ -11,6 +11,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../design-system/tokens.css" />
+    <link rel="stylesheet" href="../design-system/components.css" />
 
     <style>
       * {
@@ -216,7 +217,7 @@
   <body>
     <div class="container">
       <header>
-        <div class="eyebrow">BRAND FOUNDATION · 0.1.0</div>
+        <div class="eyebrow">BRAND FOUNDATION · 0.2.0</div>
         <h1>Vortivax</h1>
         <p>Dark-first identity, unified color palette, and shared design tokens.</p>
       </header>
@@ -307,11 +308,35 @@
         </section>
 
         <section class="card full">
-          <div class="card-title">Buttons & Controls</div>
+          <div class="card-title">Buttons</div>
           <div class="actions">
-            <a href="#" class="btn btn-primary">Start a Project</a>
-            <a href="#" class="btn btn-outline">View Work</a>
+            <button class="vv-button vv-button--primary">Primary</button>
+            <button class="vv-button vv-button--secondary">Secondary</button>
+            <button class="vv-button vv-button--ghost">Ghost</button>
+            <button class="vv-button vv-button--primary" disabled>Disabled</button>
           </div>
+        </section>
+
+        <section class="card">
+          <div class="card-title">Form Controls</div>
+          <div style="display:grid; gap:16px;">
+            <label class="vv-field">
+              <span class="vv-label">Email address</span>
+              <input class="vv-input" type="email" placeholder="name@example.com" />
+            </label>
+            <label class="vv-field">
+              <span class="vv-label">Message</span>
+              <textarea class="vv-textarea" placeholder="Write a message..."></textarea>
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-title">Content Card</div>
+          <article class="vv-card">
+            <h3 class="vv-card__title">Component foundation</h3>
+            <p class="vv-card__description">A reusable surface using shared Vortivax tokens.</p>
+          </article>
         </section>
       </main>
     </div>
