@@ -120,3 +120,7 @@ This project is establishing its identity, design standards, documentation, and 
 ---
 
 _Vortivax — Thoughtful Technology. Built with Purpose._
+
+## User Guide
+
+For a complete Arabic guide to the repository structure, every file's purpose, editing the website and brand preview, changing tokens and components, managing logo assets, and using Git safely, see [`docs/USER-GUIDE.md`](./docs/USER-GUIDE.md).
