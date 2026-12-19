@@ -45,26 +45,14 @@ Vortivax/
 │       ├── exports/
 │       └── _archive/
 │           ├── old-logos/
-│           │   ├── vortivax-app-icon.svg
-│           │   ├── vortivax-logo-dark.svg
-│           │   └── vortivax-logo-light.svg
 │           └── old-tokens/
-│               ├── tokens.json
-│               └── vortivax-tokens.css
 ├── design-system/
 │   ├── tokens.css
 │   └── tokens.json
 ├── docs/
 │   ├── BRAND-GUIDELINES.md
 │   ├── DESIGN-SYSTEM.md
-│   ├── LOGO-ARCHITECTURE.md
-│   ├── LOGO-ASSET-STRUCTURE.md
-│   ├── LOGO-ENGINEERING-STATUS.md
-│   ├── LOGO-EXPORT-STANDARDS.md
-│   ├── LOGO-QUALITY-CHECKLIST.md
-│   ├── LOGO-SCALING-STANDARDS.md
-│   ├── LOGO-SPECIFICATION.md
-│   └── LOGO-USAGE-STANDARDS.md
+│   └── LOGO-*.md
 ├── preview/
 │   └── vortivax-brand-preview.html
 ├── .gitignore
@@ -76,10 +64,11 @@ Vortivax/
 
 ## Brand Foundation
 
-The initial visual direction is based on:
+The current visual foundation uses:
 
-- Calm, dark-first technology identity (`#090B10`).
-- Restrained blue (`#2563EB`) and soft blue (`#3B82F6`) accents with pure white (`#FFFFFF`).
+- Dark-first interface background: `#090B10`.
+- One primary brand blue: `#3B82F6`.
+- Deep blue hover state: `#2563EB`.
 - Inter typography.
 - 4px spacing scale.
 - Semantic design tokens.
@@ -91,11 +80,7 @@ Import the design tokens into a CSS project:
 
 ```css
 @import "./design-system/tokens.css";
-```
 
-Example:
-
-```css
 :root {
   background: var(--vv-bg);
   color: var(--vv-text);
@@ -112,12 +97,11 @@ To preview the brand assets locally, open `preview/vortivax-brand-preview.html` 
 
 ## Development Status
 
-**Current Version:** 0.1.0  
+**Current Version:** 0.2.0  
 **Status:** Foundation  
-**Repository:** Private  
 **Platform:** Brand-level foundation
 
-This project is currently establishing its identity, design standards, documentation, and web presence.
+This project is establishing its identity, design standards, documentation, and web presence.
 
 ## Roadmap
 
@@ -129,9 +113,9 @@ This project is currently establishing its identity, design standards, documenta
 
 ## Important Notes
 
-- Active master logos are stored in `assets/logo/master/` using stable filenames (`vortivax-app-icon.png` and `vortivax-logo-dark.png`) so future updates do not break HTML references.
-- Previous SVG drafts and legacy token files are safely isolated under `assets/logo/_archive/` for reference only and are not used in production.
-- A finalized production vector (SVG) set and sized exports (`assets/logo/exports/`) can be added in a future update.
+- Active logo references are stored in `assets/logo/master/` as PNG files.
+- Previous SVG drafts and legacy token files are archived and are not used in production.
+- Final production SVG assets are intentionally deferred to a later task.
 
 ---
 
