@@ -92,7 +92,7 @@ Planned component inventory for future shared UI work:
 - Empty State
 - Error State
 
-Each component should define its purpose, variants, sizes, interaction states, and accessibility behavior.
+Usage examples and current limitations are documented in `docs/COMPONENTS.md`. Each component should define its purpose, variants, sizes, interaction states, and accessibility behavior.
 
 ## 9. Interaction States
 
