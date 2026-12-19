@@ -70,17 +70,19 @@ Use borders and restrained shadows to establish hierarchy. Avoid excessive effec
 Initial reusable CSS primitives are available in `design-system/components.css`:
 
 - Button: primary, secondary, and ghost variants; small, default, and large sizes; disabled and focus-visible states.
-- Input: text/email and other native input types, with placeholder, disabled, and focus-visible states.
+- Input: native input types, with placeholder, disabled, and focus-visible states.
 - Textarea: resizable multiline field with shared field styling.
+- Select: native select element with shared field styling.
 - Card: reusable content surface with title and description styles.
+- Field and Label: shared form-field layout and label styles.
+
+These are framework-independent CSS classes, not React, Vue, or web components. Usage examples and current limitations are documented in `docs/COMPONENTS.md`.
 
 Planned component inventory for future shared UI work:
 
-- Select
 - Checkbox
 - Radio
 - Switch
-- Card
 - Dialog
 - Dropdown
 - Tooltip
@@ -92,7 +94,7 @@ Planned component inventory for future shared UI work:
 - Empty State
 - Error State
 
-Usage examples and current limitations are documented in `docs/COMPONENTS.md`. Each component should define its purpose, variants, sizes, interaction states, and accessibility behavior.
+Add components when a real product needs them and their behavior can be specified and tested. Each component should define its purpose, variants, sizes, interaction states, and accessibility behavior.
 
 ## 9. Interaction States
 
