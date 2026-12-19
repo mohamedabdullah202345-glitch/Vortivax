@@ -1,4 +1,5 @@
 @import url("./design-system/tokens.css");
+@import url("./design-system/components.css");
 
 * {
   box-sizing: border-box;
