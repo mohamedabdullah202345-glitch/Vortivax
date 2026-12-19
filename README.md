@@ -82,6 +82,7 @@ Import the design tokens into a CSS project:
 
 ```css
 @import "./design-system/tokens.css";
+@import "./design-system/components.css";
 
 :root {
   background: var(--vv-bg);
@@ -95,7 +96,9 @@ For light theme support:
 <html data-theme="light"></html>
 ```
 
-To preview the brand assets locally, open `preview/vortivax-brand-preview.html` in your browser.
+To preview the brand assets and initial UI primitives locally, open `preview/vortivax-brand-preview.html` in your browser.
+
+For component class names, HTML examples, and accessibility guidance, see [`docs/COMPONENTS.md`](./docs/COMPONENTS.md).
 
 ## Development Status
 
