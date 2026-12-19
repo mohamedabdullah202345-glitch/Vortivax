@@ -1,0 +1,78 @@
+/* Vortivax UI primitives — foundation set */
+.vv-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--vv-space-2);
+  min-height: 40px;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--vv-radius-sm);
+  font: 600 14px/1.2 var(--vv-font-family);
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--vv-motion-normal) var(--vv-ease-standard),
+    border-color var(--vv-motion-normal) var(--vv-ease-standard),
+    color var(--vv-motion-normal) var(--vv-ease-standard),
+    transform var(--vv-motion-fast) var(--vv-ease-standard);
+}
+.vv-button:hover:not(:disabled) { transform: translateY(-1px); }
+.vv-button:active:not(:disabled) { transform: translateY(0); }
+.vv-button:focus-visible,
+.vv-input:focus-visible,
+.vv-textarea:focus-visible,
+.vv-select:focus-visible {
+  outline: 2px solid var(--vv-primary);
+  outline-offset: 3px;
+}
+.vv-button:disabled { opacity: 0.48; cursor: not-allowed; }
+.vv-button--primary { background: var(--vv-primary); color: var(--vv-on-primary); }
+.vv-button--primary:hover:not(:disabled) { background: var(--vv-primary-hover); }
+.vv-button--secondary { background: var(--vv-surface-elevated); border-color: var(--vv-border); color: var(--vv-text); }
+.vv-button--secondary:hover:not(:disabled) { border-color: var(--vv-primary); }
+.vv-button--ghost { background: transparent; color: var(--vv-text); }
+.vv-button--ghost:hover:not(:disabled) { background: var(--vv-surface-elevated); }
+.vv-button--sm { min-height: 32px; padding: 7px 12px; font-size: 13px; }
+.vv-button--lg { min-height: 48px; padding: 13px 20px; font-size: 15px; }
+
+.vv-input,
+.vv-textarea,
+.vv-select {
+  display: block;
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid var(--vv-border);
+  border-radius: var(--vv-radius-sm);
+  background: var(--vv-bg);
+  color: var(--vv-text);
+  font: 400 14px/1.5 var(--vv-font-family);
+  transition: border-color var(--vv-motion-normal) var(--vv-ease-standard);
+}
+.vv-input::placeholder,
+.vv-textarea::placeholder { color: var(--vv-text-muted); opacity: 1; }
+.vv-input:hover:not(:disabled),
+.vv-textarea:hover:not(:disabled),
+.vv-select:hover:not(:disabled) { border-color: var(--vv-text-muted); }
+.vv-input:disabled,
+.vv-textarea:disabled,
+.vv-select:disabled { opacity: 0.55; cursor: not-allowed; }
+.vv-textarea { min-height: 104px; resize: vertical; }
+.vv-field { display: grid; gap: var(--vv-space-2); }
+.vv-label { color: var(--vv-text); font: 500 13px/1.4 var(--vv-font-family); }
+
+.vv-card {
+  padding: var(--vv-space-6);
+  border: 1px solid var(--vv-border);
+  border-radius: var(--vv-radius-md);
+  background: var(--vv-surface);
+  color: var(--vv-text);
+}
+.vv-card__title { margin: 0 0 var(--vv-space-2); font-size: 16px; font-weight: 600; }
+.vv-card__description { margin: 0; color: var(--vv-text-muted); font-size: 14px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .vv-button, .vv-input, .vv-textarea, .vv-select { transition: none; }
+  .vv-button:hover:not(:disabled), .vv-button:active:not(:disabled) { transform: none; }
+}
