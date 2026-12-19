@@ -1,10 +1,69 @@
-﻿:root {
+:root {
+  color-scheme: dark;
+
+  /* Brand */
+  --vv-primary: #3b82f6;
+  --vv-primary-hover: #2563eb;
+  --vv-accent: var(--vv-primary);
+  --vv-on-primary: #ffffff;
+
+  /* Dark theme */
   --vv-bg: #090b10;
   --vv-surface: #0f141f;
+  --vv-surface-elevated: #151d2b;
   --vv-border: #1e293b;
-  --vv-primary: #2563eb;
-  --vv-accent: #3b82f6;
   --vv-text: #ffffff;
-  --vv-muted: #94a3b8;
-  --r: 12px;
+  --vv-text-muted: #94a3b8;
+  --vv-muted: var(--vv-text-muted);
+
+  /* Status */
+  --vv-success: #22c55e;
+  --vv-warning: #f59e0b;
+  --vv-danger: #ef4444;
+  --vv-info: var(--vv-primary);
+
+  /* Typography */
+  --vv-font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  --vv-font-regular: 400;
+  --vv-font-medium: 500;
+  --vv-font-semibold: 600;
+  --vv-font-bold: 700;
+
+  /* Spacing: 4px base */
+  --vv-space-1: 4px;
+  --vv-space-2: 8px;
+  --vv-space-3: 12px;
+  --vv-space-4: 16px;
+  --vv-space-5: 20px;
+  --vv-space-6: 24px;
+  --vv-space-8: 32px;
+  --vv-space-10: 40px;
+  --vv-space-12: 48px;
+  --vv-space-16: 64px;
+
+  /* Radius */
+  --vv-radius-sm: 8px;
+  --vv-radius-md: 12px;
+  --vv-radius-lg: 16px;
+  --vv-radius-xl: 20px;
+  --vv-radius-full: 9999px;
+  --r: var(--vv-radius-md);
+
+  /* Motion */
+  --vv-motion-fast: 120ms;
+  --vv-motion-normal: 200ms;
+  --vv-motion-slow: 260ms;
+  --vv-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --vv-bg: #f8fafc;
+  --vv-surface: #ffffff;
+  --vv-surface-elevated: #f1f5f9;
+  --vv-border: #e2e8f0;
+  --vv-text: #0f172a;
+  --vv-text-muted: #64748b;
+  --vv-muted: var(--vv-text-muted);
 }
