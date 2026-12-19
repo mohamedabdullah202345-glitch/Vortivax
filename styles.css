@@ -76,7 +76,7 @@ body {
   color: var(--vv-text-muted);
   text-decoration: none;
   font-size: 0.95rem;
-  transition: color 0.2s;
+  transition: color var(--vv-motion-normal) var(--vv-ease-standard);
 }
 .nav-links a:hover {
   color: var(--vv-text);
@@ -250,5 +250,19 @@ footer {
   }
   .nav-links a:not(.btn) {
     display: none;
+  }
+}
+
+
+/* Respect users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
