@@ -74,7 +74,7 @@ The current visual foundation uses:
 - 4px spacing scale.
 - Semantic design tokens.
 - Reusable CSS primitives for buttons, form fields, textareas, and cards.
-- Dark and light theme support.
+- Dark theme is the current validated experience; light-theme tokens are defined but the site is not yet fully validated in light mode.
 
 ## Quick Start
 
@@ -102,7 +102,7 @@ For component class names, HTML examples, and accessibility guidance, see [`docs
 
 ## Development Status
 
-**Current Version:** 0.2.0  
+**Current Version:** 0.2.2  
 **Status:** Foundation  
 **Platform:** Brand-level foundation
 
