@@ -25,6 +25,7 @@ The canonical foundation files are:
 
 - `design-system/tokens.json` — structured design values.
 - `design-system/tokens.css` — CSS custom properties used by interfaces.
+- `design-system/components.css` — reusable CSS primitives for core interface components.
 - `docs/BRAND-GUIDELINES.md` — brand direction and usage rules.
 
 Do not create competing global values in individual products. If a shared value changes, update the source tokens first.
@@ -66,11 +67,15 @@ Use borders and restrained shadows to establish hierarchy. Avoid excessive effec
 
 ## 8. Components
 
-Core component inventory for future shared UI work:
+Initial reusable CSS primitives are available in `design-system/components.css`:
 
-- Button
-- Input
-- Textarea
+- Button: primary, secondary, and ghost variants; small, default, and large sizes; disabled and focus-visible states.
+- Input: text/email and other native input types, with placeholder, disabled, and focus-visible states.
+- Textarea: resizable multiline field with shared field styling.
+- Card: reusable content surface with title and description styles.
+
+Planned component inventory for future shared UI work:
+
 - Select
 - Checkbox
 - Radio
@@ -123,9 +128,9 @@ Products should be usable across supported screen sizes. Layouts must adapt with
 
 ## 13. Implementation Rules
 
-- Import `design-system/tokens.css`.
+- Import `design-system/tokens.css` and `design-system/components.css`.
 - Reuse shared tokens.
-- Avoid duplicated component styles.
+- Avoid duplicated component styles; extend the shared primitives instead.
 - Keep components modular.
 - Document important design decisions.
 - Test components in both themes.
