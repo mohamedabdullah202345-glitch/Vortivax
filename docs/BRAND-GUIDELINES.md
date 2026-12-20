@@ -32,7 +32,7 @@ Vortivax should communicate:
 
 ## 3. Core Brand Colors
 
-Vortivax uses one primary brand color. Do not introduce a second competing accent.
+The interface uses a primary action blue. The original-color logo also uses cyan as a distinct brand accent.
 
 | Role | Name | Value |
 |---|---|---|
@@ -40,7 +40,11 @@ Vortivax uses one primary brand color. Do not introduce a second competing accen
 | Primary hover | Deep Blue | `#2563EB` |
 | On-primary | White | `#FFFFFF` |
 
-The former cyan accent is retired and must not be used in new designs.
+The original-color logo uses cyan `#00A8C6` to `#00BBD4`, blue `#2055D5` / `#2862E5` / `#285AD1`, and white/silver. Preserve these colors in the logo; use cyan selectively in interfaces, not as a replacement for action or status colors.
+
+## Logo assets
+
+Use the original-color SVGs in `assets/logo/final-original-colors/`. The transparent icon is intended for dark backgrounds; the dark icon includes its background. The technology logo is a dark 16:9 cover. Keep `assets/logo/master/` as reference material. Avoid stretching or recoloring the logo.
 
 ## 4. Interface Color Foundations
 
