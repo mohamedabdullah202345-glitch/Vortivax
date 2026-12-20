@@ -38,6 +38,10 @@ Its foundation includes:
 Vortivax/
 ├── assets/
 │   └── logo/
+│       ├── final-original-colors/
+│       │   ├── vortivax-icon-transparent.svg
+│       │   ├── vortivax-icon-dark.svg
+│       │   └── vortivax-logo-technology.svg
 │       └── master/
 │           ├── vortivax-app-icon.png
 │           └── vortivax-logo-dark.png
@@ -113,9 +117,10 @@ This project is establishing its identity, design standards, documentation, and 
 
 ## Important Notes
 
-- Active logo references are stored in `assets/logo/master/` as PNG files.
+- Original-color SVG assets are in `assets/logo/final-original-colors/`. The transparent icon is for dark backgrounds; the dark icon includes a background; the technology logo is a 16:9 cover.
+- Reference PNGs remain in `assets/logo/master/`.
 - Previous SVG drafts and legacy token files are archived and are not used in production.
-- Final production SVG assets are intentionally deferred to a later task.
+- The logo retains its original blue, cyan, and white/silver palette. Interface action colors remain separate.
 
 ---
 
