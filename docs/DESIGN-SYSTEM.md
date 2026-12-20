@@ -35,10 +35,12 @@ Do not create competing global values in individual products. If a shared value 
 - Use semantic color tokens instead of hardcoded interface colors.
 - Vortivax Blue (`#3B82F6`) is the single primary brand color.
 - Deep Blue (`#2563EB`) is reserved for hover and pressed emphasis.
-- The former cyan accent is retired.
+- Original-color SVG logos use cyan `#00A8C6`–`#00BBD4` and blue `#2055D5` / `#2862E5` / `#285AD1`. These are logo colors; interface action tokens remain unchanged.
 - Use semantic tokens for dark and light theme values. The current marketing site and preview remain dark-first; light mode is not considered fully supported until all surfaces and states are validated.
 - Use status colors consistently for success, warning, danger, and information.
 - Maintain sufficient contrast between text and backgrounds.
+
+Logo assets live in `assets/logo/final-original-colors/`; use the original SVGs rather than raster references for the brand preview.
 
 ## 5. Typography
 
