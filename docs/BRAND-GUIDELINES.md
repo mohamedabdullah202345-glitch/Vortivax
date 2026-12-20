@@ -44,7 +44,7 @@ The original-color logo uses cyan `#00A8C6` to `#00BBD4`, blue `#2055D5` / `#286
 
 ## Logo assets
 
-Use the original-color SVGs in `assets/logo/`. The transparent icon is intended for dark backgrounds; the dark icon includes its background. The technology logo is a dark 16:9 cover. Keep `assets/logo/master/` as reference material. Avoid stretching or recoloring the logo.
+Use the original-color SVGs in `assets/logo/`. The transparent icon is intended for dark backgrounds; the dark icon includes its background. The technology cover is a dark 16:9 composition. Keep `assets/logo/master/` as reference material. Avoid stretching or recoloring the logo.
 
 ## 4. Interface Color Foundations
 
@@ -138,7 +138,7 @@ Components must consume semantic tokens so both themes remain consistent.
 
 ## 11. Logo Status
 
-The currently stored raster logo assets remain the active visual references. The archived SVG drafts are not approved production masters.
+The current SVG assets are the active working versions: a transparent symbol, a dark-background icon, and a 16:9 technology cover. PNG files remain visual references; archived SVG drafts are not active assets.
 
 **Status:** Raster reference active / production SVG deferred.
 

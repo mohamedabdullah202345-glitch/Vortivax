@@ -6,6 +6,10 @@ All notable changes to Vortivax are documented here.
 
 ### Changed
 
+- Distinguished the SVG technology cover from the two icon variants; use SVG assets on the landing page.
+
+### Changed
+
 - Promoted the three current SVG logo assets to `assets/logo/` and updated references.
 
 ### Changed
