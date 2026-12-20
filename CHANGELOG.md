@@ -2,6 +2,14 @@
 
 All notable changes to Vortivax are documented here.
 
+## [Unreleased]
+
+### Changed
+
+- Added original-color SVG logo assets to the brand preview.
+- Documented cyan and blue as logo colors, separate from interface action tokens.
+- Updated the README and brand/design guidance for the SVG asset directory.
+
 ## [0.2.2] - 2026-12-19
 
 ### Improved
