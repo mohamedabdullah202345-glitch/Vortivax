@@ -40,7 +40,7 @@ Do not create competing global values in individual products. If a shared value 
 - Use status colors consistently for success, warning, danger, and information.
 - Maintain sufficient contrast between text and backgrounds.
 
-Logo assets live in `assets/logo/final-original-colors/`; use the original SVGs rather than raster references for the brand preview.
+Logo assets live in `assets/logo/`; use the original SVGs rather than raster references for the brand preview.
 
 ## 5. Typography
 
