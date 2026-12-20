@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="576" viewBox="0 0 1024 576">
+<defs>
+<radialGradient id="background"><stop stop-color="#0C101A"/><stop offset="1" stop-color="#080C15"/></radialGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F7F8FA"/></linearGradient>
+<linearGradient id="f"><stop stop-color="#BAC1CC"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#2055D5"/><stop offset=".5" stop-color="#2862E5"/><stop offset="1" stop-color="#285AD1"/></linearGradient>
+<linearGradient id="c" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#00A8C6"/><stop offset="1" stop-color="#00BBD4"/></linearGradient>
+</defs>
+<rect width="1024" height="576" fill="url(#background)"/>
+<g id="Icon">
+<path d="M175 217 L296 246.5 L282 271.5 L233.5 260 L214.5 226.5 Z" fill="url(#f)"/>
+<path d="M175 217 L214.5 226.5 L260.8 308 L243.5 337.5 Z" fill="url(#w)"/>
+<path d="M250.8 350 L326 219 L372.7 196 L268 379.5 Z" fill="url(#b)"/>
+<path d="M294.2 359 L351 259.5 L373 265.2 L329.5 341.5 Z" fill="url(#c)"/>
+</g>
+<g id="VORTIVAX" fill="#FAFAFB" fill-rule="evenodd">
+<path d="M415.5 251.8 H428.5 L444.5 295.2 L460.8 251.8 H473.5 L450 310.5 H439 Z"/>
+<path d="M505.5 250.8 C488 250.8 475.5 264 475.5 281.2 C475.5 298.5 488 311.5 505.5 311.5 C522.8 311.5 535.5 298.5 535.5 281.2 C535.5 264 522.8 250.8 505.5 250.8 Z M505.5 261.8 C516 261.8 523.5 270.3 523.5 281.2 C523.5 292 516 300.5 505.5 300.5 C495 300.5 487.5 292 487.5 281.2 C487.5 270.3 495 261.8 505.5 261.8 Z"/>
+<path d="M545.5 251.8 H572 C585 251.8 593 259 593 271 C593 279.5 588.5 285.5 580 289 L595 310.5 H581.2 L567.7 290.5 H557.3 V310.5 H545.5 Z M557.3 262.5 V280.2 H571.2 C577.5 280.2 581 276.8 581 271.3 C581 265.5 577.5 262.5 571.2 262.5 Z"/>
+<path d="M599.3 251.8 H646.8 V262.8 H628.8 V310.5 H617 V262.8 H599.3 Z"/>
+<path d="M656 251.8 H667.8 V310.5 H656 Z"/>
+<path d="M676 251.8 H689 L705.2 295.2 L721.4 251.8 H734 L710.6 310.5 H699.5 Z"/>
+<path d="M729.5 310.5 L754.3 251.5 H765.5 L790.2 310.5 H777.8 L772.4 297.3 H747 L741.7 310.5 Z M751.1 287.3 H768.3 L759.7 266 Z"/>
+<path d="M794 251.8 H807.8 L821 271.5 L834.4 251.8 H848 L828.2 280.4 L849 310.5 H835 L820.8 289.7 L806.8 310.5 H793.2 L813.7 280.6 Z"/>
+</g>
+<g id="TECHNOLOGY" fill="none" stroke="#9199AA" stroke-width="3.1" stroke-linejoin="miter">
+<path d="M511 332.5 H525.5 M518.3 332.5 V349"/>
+<path d="M548.5 332.5 H536.5 V347.7 H548.5 M536.5 340 H547.5"/>
+<path d="M573.2 335 C571 332.7 569.5 332.2 567 332.2 C562.5 332.2 559.5 335.7 559.5 340.2 C559.5 344.6 562.5 348.1 567 348.1 C569.7 348.1 571.5 347.2 573.3 345.3"/>
+<path d="M585.3 331 V349 M597.6 331 V349 M585.3 340 H597.6"/>
+<path d="M611.7 349 V332.5 L624.2 347.7 V331"/>
+<ellipse cx="645" cy="340.1" rx="8" ry="8"/>
+<path d="M666.3 331 V347.7 H677"/>
+<ellipse cx="694.5" cy="340.1" rx="8" ry="8"/>
+<path d="M728.5 334.3 C726.5 332.8 724.8 332.1 722.3 332.1 C717.8 332.1 714.4 335.6 714.4 340.1 C714.4 344.8 717.8 348.1 722.3 348.1 C725 348.1 727.2 347.2 728.5 346 V340.6 H722.2"/>
+<path d="M739.3 331.5 L746.5 341.5 L753.8 331.5 M746.5 341.5 V349"/>
+</g>
+</svg>
