@@ -63,13 +63,15 @@ The logo system should support:
 
 ## 5. Color Requirements
 
-Primary:
+Interface actions:
 
-- Vortivax Blue: #2563EB
+- UI Primary: #3B82F6
+- UI Primary Hover: #2563EB
 
-Secondary:
+Original-color logo:
 
-- Vortivax Cyan: #06B6D4
+- Logo Blue: #2055D5 / #2862E5 / #285AD1
+- Logo Cyan: #00A8C6 → #00BBD4
 
 Neutral:
 

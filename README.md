@@ -38,7 +38,6 @@ Its foundation includes:
 Vortivax/
 ├── assets/
 │   └── logo/
-│       ├── 
 │       │   ├── vortivax-icon-transparent.svg
 │       │   ├── vortivax-icon-dark.svg
 │       │   └── vortivax-logo-technology.svg
