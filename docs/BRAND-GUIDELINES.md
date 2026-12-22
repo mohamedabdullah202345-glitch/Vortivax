@@ -138,9 +138,9 @@ Components must consume semantic tokens so both themes remain consistent.
 
 ## 11. Logo Status
 
-The currently stored raster logo assets remain the active visual references. The archived SVG drafts are not approved production masters.
+The original-color SVG assets in `assets/logo/` are the active visual assets described above. PNGs in `assets/logo/master/` remain reference archives. This does not imply final master approval or availability of light-background or horizontal navbar SVGs.
 
-**Status:** Raster reference active / production SVG deferred.
+**Status:** Active SVG assets / final logo engineering approval pending.
 
 ## 12. Governance
 
